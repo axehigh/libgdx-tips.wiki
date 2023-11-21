@@ -12,6 +12,10 @@ Use Image Assets in IntelliJ, and update Android Manifest file to use the new mi
         android:icon="@mipmap/ic_launcher"
 ~~~
 
+# Fonts
+[Fonts](Fonts.md)
+
+
 # GFX
 # Cool GFX
 ![CraftPix](https://craftpix.net/wp-content/themes/craftpix/assets/images/logo.svg)  
