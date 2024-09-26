@@ -1,6 +1,6 @@
 #  My Libgdx-tips wiki!
 
-**Tips I found nuseful for Libgdx development**
+**Tips I found useful for Libgdx development**
 
 # Icons
 ## Android Launcher Icons
